@@ -1,0 +1,2 @@
+# Runtime dependency. Everything else is the Python standard library.
+openvr>=1.26.701
